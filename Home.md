@@ -5,11 +5,11 @@ Simple Dialogue adds lightweight left/right NPC dialogue trees to Paper servers.
 ## Pages
 
 - [Installation](https://github.com/Kcajpanda/simple_dialogue/wiki/Installation)
-- [Quick Start](Quick-Start.md)
-- [Commands](Commands.md)
-- [Dialogue Authoring](Dialogue-Authoring.md)
-- [Compatibility And Releases](Compatibility-And-Releases.md)
-- [Troubleshooting](Troubleshooting.md)
+- [Quick Start](https://github.com/Kcajpanda/simple_dialogue/wiki/Quick-Start)
+- [Commands](https://github.com/Kcajpanda/simple_dialogue/wiki/Commands)
+- [Dialogue Authoring](https://github.com/Kcajpanda/simple_dialogue/wiki/Dialogue-Authoring)
+- [Compatibility And Releases](https://github.com/Kcajpanda/simple_dialogue/wiki/Compatibility-And-Releases)
+- [Troubleshooting](https://github.com/Kcajpanda/simple_dialogue/wiki/Troubleshooting)
 
 ## Docs Strategy
 
